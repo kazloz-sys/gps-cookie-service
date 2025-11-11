@@ -1,0 +1,14 @@
+{
+  "name": "gps-cookie-service",
+  "version": "1.0.0",
+  "description": "Servicio para obtener cookies de GPS Property mediante Puppeteer",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "puppeteer": "^23.0.0"
+  }
+}
